@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VU Radio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="VU Logo">
+    </div>
+    <div class="menu">&#9776;</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="overlay">
+      <h1><span class="blue">VU</span> Radio<span class="mic">🎤</span></h1>
+      <p>Feel the Hit!</p>
+      <button id="playBtn">Start Listening</button>
+    </div>
+  </section>
+
+  <!-- Audio Player (Hidden) -->
+  <audio id="radioPlayer" src="http://stream-url-here/stream" preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
